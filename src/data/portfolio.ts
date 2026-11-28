@@ -82,7 +82,7 @@ export const projects: Project[] = [
       accent: "#89AACC",
       secondaryAccent: "#55D6BE",
       screenLabel: "Ride intake",
-      metric: "200+ users",
+      metric: "10+ ride requests",
     },
     details: [
       {
@@ -108,7 +108,7 @@ export const projects: Project[] = [
       {
         heading: "Impact",
         body:
-          "The result was faster, more consistent scheduling, fewer communication breakdowns, and a service that felt easier for elderly patients to understand and trust. The stronger brand presence also improved recognition and confidence.",
+          "The system is live, and more than 10 real ride requests have come through it so far. The goal was a service that is easier for elderly patients and facility staff to understand, with ride details that carry from request to confirmation.",
       },
     ],
   },
@@ -429,7 +429,7 @@ export const explorations: ExplorationItem[] = [
 ];
 
 export const stats: StatItem[] = [
-  { value: "200+", label: "Users Supported" },
+  { value: "10+", label: "Real Ride Requests" },
   { value: "$10K+", label: "Revenue Generated" },
   { value: "150+", label: "Families Per Season" },
 ];

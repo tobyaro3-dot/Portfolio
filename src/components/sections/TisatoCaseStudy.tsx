@@ -210,10 +210,10 @@ function TisatoHero() {
             <div className="mt-5 rounded-[1.5rem] border border-white/7 bg-[linear-gradient(180deg,rgba(255,255,255,0.03),rgba(0,0,0,0.14))] p-4">
               <div className="grid gap-3 sm:grid-cols-2">
                 {[
-                  ["Patient", "Mary E."],
+                  ["Rider", "Sample rider"],
                   ["Pickup", "Lake Baldwin"],
-                  ["Facility", "AdventHealth"],
-                  ["Appointment", "Dialysis"],
+                  ["Facility", "Sample clinic"],
+                  ["Appointment", "Medical visit"],
                 ].map(([label, value], index) => (
                   <motion.div
                     key={label}
@@ -447,6 +447,53 @@ function TisatoGallerySection() {
   );
 }
 
+const adminShots = [
+  {
+    src: "/tisato-admin/queue.webp",
+    title: "One row per ride",
+    copy: "Each booking shows time, rider, route, mobility need and a six-step progress bar, so a dispatcher can scan the day at a glance.",
+  },
+  {
+    src: "/tisato-admin/ticket.webp",
+    title: "Details and actions on demand",
+    copy: "Opening a row reveals the full trip details, an internal note, and the status control.",
+  },
+  {
+    src: "/tisato-admin/analytics.webp",
+    title: "Numbers the team can use",
+    copy: "Rides by status, service type, facility, referral source and area, with revenue and unpaid balance for any date range.",
+  },
+];
+
+function TisatoAdminSection() {
+  return (
+    <section className="relative px-6 py-20 md:px-10 lg:px-16">
+      <div className="mx-auto max-w-[1220px] overflow-hidden rounded-[2.6rem] border border-white/8 bg-[linear-gradient(180deg,rgba(24,15,39,0.94),rgba(13,8,22,0.9))] p-6 shadow-[0_30px_100px_rgba(0,0,0,0.26)] backdrop-blur-xl md:p-8">
+        <div className="mb-8">
+          <p className="text-xs uppercase tracking-[0.35em] text-muted">Admin portal</p>
+          <h2 className="mt-4 max-w-4xl text-4xl font-light leading-[1.04] md:text-6xl">
+            A dispatch board the team can run the day from.
+          </h2>
+          <p className="mt-5 max-w-3xl text-base leading-8 text-text-primary/70">
+            I built the booking queue, status steps, notes, ride archive and analytics behind TISATO's live booking form. More than 10 real ride requests have come through the system so far. These screens are a demo build with sample data, so no rider information is shown.
+          </p>
+        </div>
+        <div className="grid gap-6 lg:grid-cols-3">
+          {adminShots.map((shot) => (
+            <figure key={shot.src} className="overflow-hidden rounded-[1.6rem] border border-white/10 bg-white/[0.03]">
+              <img src={shot.src} alt={shot.title + " (demo build, sample data)"} loading="lazy" className="w-full" />
+              <figcaption className="p-5">
+                <h3 className="text-lg text-text-primary">{shot.title}</h3>
+                <p className="mt-2 text-sm leading-7 text-text-primary/68">{shot.copy}</p>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function TisatoOutcomes() {
   return (
     <section className="relative px-6 pb-20 pt-20 md:px-10 lg:px-16">
@@ -511,6 +558,7 @@ export function TisatoCaseStudy() {
       <TisatoHero />
       <TisatoInsightPanel />
       <TisatoWorkflowStrip />
+      <TisatoAdminSection />
       <TisatoGallerySection />
       <TisatoOutcomes />
       <TisatoReflection />
