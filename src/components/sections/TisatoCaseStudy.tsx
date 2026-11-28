@@ -475,7 +475,7 @@ function TisatoAdminSection() {
             A dispatch board the team can run the day from.
           </h2>
           <p className="mt-5 max-w-3xl text-base leading-8 text-text-primary/70">
-            I built the booking queue, status steps, notes, ride archive and analytics behind TISATO's live booking form. More than 10 real ride requests have come through the system so far. These screens are a demo build with sample data, so no rider information is shown.
+            I built the booking queue, status steps, notes, ride archive and analytics behind TISATO's live booking form. More than 20 patients have used the system so far. These screens are a demo build with sample data, so no rider information is shown.
           </p>
         </div>
         <div className="grid gap-6 lg:grid-cols-3">
